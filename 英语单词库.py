@@ -2,7 +2,7 @@ import sys
 import subprocess
 import os
 
-
+#说明
 def ensure_nltk():
 	try:
 		import nltk  # noqa: F401
